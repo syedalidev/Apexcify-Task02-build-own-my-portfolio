@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <title>Syed Ali Developer</title>
+</head>
+
+<body>
+    <!-- Loading Animation -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" data-aos="fade-right">
+                <img src="./images/game-developer-icon-game-design-icon-gamepad-icon-yn0SVydQ__1_-removebg-preview.png" alt="Logo">
+            </div>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="#Home">Home</a></li>
+                    <li><a class="nav-link" href="#About">About</a></li>
+                    <li><a class="nav-link" href="#skill">Skills</a></li>
+                    <li><a class="nav-link" href="#services">Services</a></li>
+                    <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fa-regular fa-moon" id="theme-icon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="Home">
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up">
+                <div class="hero-text">
+                    <h2 class="hero-greeting">Hello, I am</h2>
+                    <h1 class="hero-name">Syed Ali</h1>
+                    <h3 class="hero-title">MERN Stack Developer</h3>
+                    <p class="hero-description">I am a professional website developer with two years of working experience in Responsive Web Design and Development.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-3d glow-on-hover">Download CV</button>
+                        <button class="btn btn-secondary btn-3d glow-on-hover">Hire Me</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image" data-aos="fade-left">
+                <div class="floating-card">
+                    <img src="./images/3344241-removebg-preview.png" alt="Syed Ali">
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="About">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-container">
+                        <img src="./images/KOLORO_1749322368164.jpg" alt="">
+                        <!-- <img src="./images/Untitled_design__1_-removebg-preview.png" alt="About Me"> -->
+                    </div>
+                </div>
+
+                <div class="about-text" data-aos="fade-left">
+                    <h2 class="section-title">About <span>Me</span></h2>
+                    <h3 class="about-subtitle">Hi, I am Here To Help Your Next Project</h3>
+                    <p class="about-description">Experienced MERN Stack Developer Ready to Elevate Your Projects! Hello! 👋 With over 2 years in MERN stack development, I'm thrilled to offer my full-time freelance services! From proven expertise in diverse projects to a passion for perfection, I guarantee 5-star satisfaction. My skills encompass cutting-edge technologies, creative problem-solving, and timely delivery. Beyond code, I'm your collaborative partner for success.</p>
+                    <button class="btn btn-primary">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skill">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My <span>Skills</span></h2>
+            
+            <div class="skills-grid">
+                <div class="skill-card glow-on-hover" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+                    <h3>React.js</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-node"></i>
+                    </div>
+                    <h3>Node.js</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="75"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="skill-icon">
+                        <img src="./images/data-server.png" alt="MongoDB">
+                    </div>
+                    <h3>MongoDB</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="70"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My <span>Services</span></h2>
+            
+            <div class="services-grid">
+                <div class="service-card glow-on-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <img src="./images/web-development (1).png" alt="Web Development">
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Web development, also known as website development, refers to the tasks associated with creating, building, and maintaining websites and web applications that run online on a browser.</p>
+                    <button class="btn btn-outline btn-3d">Read More</button>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <img src="./images/image-editing.png" alt="UI/UX Design">
+                    </div>
+                    <h3>UI/UX Designing</h3>
+                    <p>UI/UX design is the process of creating products that are easy to use and enjoyable for users. UI stands for User Interface, and UX stands for User Experience.</p>
+                    <button class="btn btn-outline">Read More</button>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <img src="./images/app-development_2335235.png" alt="App Development">
+                    </div>
+                    <h3>App Development</h3>
+                    <p>Mobile application development is the process of making software for smartphones, tablets and digital assistants, most commonly for the Android and iOS operating systems.</p>
+                    <button class="btn btn-outline">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Latest <span>Projects</span></h2>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item glow-on-hover" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="./images/2.PNG" alt="Project 1">
+                    <div class="portfolio-overlay">
+                        <h3>Project 1</h3>
+                        <p>Web Development</p>
+                        <button class="btn btn-primary btn-3d">View Project</button>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="./images/5.PNG" alt="Project 2">
+                    <div class="portfolio-overlay">
+                        <h3>Project 2</h3>
+                        <p>UI/UX Design</p>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="./images/4.PNG" alt="Project 3">
+                    <div class="portfolio-overlay">
+                        <h3>Project 3</h3>
+                        <p>App Development</p>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="./images/Capture.PNG" alt="Project 4">
+                    <div class="portfolio-overlay">
+                        <h3>Project 4</h3>
+                        <p>Full Stack</p>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="./images/1.PNG" alt="Project 5">
+                    <div class="portfolio-overlay">
+                        <h3>Project 5</h3>
+                        <p>E-commerce</p>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Contact <span>Me</span></h2>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>Syedalizxc123@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+92 XXX XXX XXXX</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" data-aos="fade-left" action="https://api.web3forms.com/submit" method="POST" id="contactForm">
+                    <input type="hidden" name="access_key" value="5887b513-dec5-493d-9717-cd67815370a3">
+                    <input type="hidden" name="subject" value="New Contact Message from Portfolio Website">
+                    <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                    
+                    <div class="form-group">
+                        <input type="text" name="name" id="contactName" placeholder="Your Name" required>
+                        <div class="form-error" id="nameError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" name="email" id="contactEmail" placeholder="Your Email" required>
+                        <div class="form-error" id="emailError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" name="phone" id="contactPhone" placeholder="Your Phone (Optional)">
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea name="message" id="contactMessage" placeholder="Your Message" rows="5" required></textarea>
+                        <div class="form-error" id="messageError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <div class="g-recaptcha" data-sitekey="6LfGX5EpAAAAAJx8c8c8c8c8c8c8c8c8c8c8c8c8c8c"></div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            Sending...
+                        </span>
+                    </button>
+                    
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Message sent successfully! I'll get back to you soon.</p>
+                    </div>
+                    
+                    <div class="form-error" id="formError" style="display: none;">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <p>Something went wrong. Please try again or contact me directly.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="currentColor" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Company Info -->
+                    <div class="footer-section" data-aos="fade-up" data-aos-delay="100">
+                        <div class="footer-logo">
+                            <img src="./images/game-developer-icon-game-design-icon-gamepad-icon-yn0SVydQ__1_-removebg-preview.png" alt="Syed Ali Logo">
+                            <h3>Syed Ali</h3>
+                        </div>
+                        <p class="footer-description">
+                            Professional MERN Stack Developer with expertise in creating modern, responsive, and user-friendly web applications.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-section" data-aos="fade-up" data-aos-delay="200">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#Home">Home</a></li>
+                            <li><a href="#About">About</a></li>
+                            <li><a href="#skill">Skills</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="footer-section" data-aos="fade-up" data-aos-delay="300">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#services">Web Development</a></li>
+                            <li><a href="#services">UI/UX Design</a></li>
+                            <li><a href="#services">App Development</a></li>
+                            <li><a href="#services">Database Design</a></li>
+                            <li><a href="#services">API Integration</a></li>
+                            <li><a href="#services">Maintenance</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="footer-section" data-aos="fade-up" data-aos-delay="400">
+                        <h4>Contact Info</h4>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <p>Email</p>
+                                    <a href="mailto:Syedalizxc123@gmail.com">Syedalizxc123@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <p>Phone</p>
+                                    <a href="tel:+923001234567">+92 300 123 4567</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <p>Location</p>
+                                    <span>Pakistan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Newsletter Subscription -->
+                <div class="newsletter-section" data-aos="fade-up" data-aos-delay="500">
+                    <div class="newsletter-content">
+                        <h3>Subscribe to Newsletter</h3>
+                        <p>Get updates about new projects and tech insights</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                Subscribe
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="footer-bottom">
+                    <div class="footer-bottom-content">
+                        <p>&copy; 2024 <strong>Syed Ali</strong>. All rights reserved.</p>
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Cookie Policy</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

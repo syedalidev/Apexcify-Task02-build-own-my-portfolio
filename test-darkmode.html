@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Test</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            transition: all 0.5s ease;
+        }
+        
+        .test-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        .theme-toggle {
+            padding: 15px;
+            border: none;
+            border-radius: 50%;
+            background: #6366f1;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 20px;
+        }
+        
+        .theme-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+        }
+        
+        .test-section {
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+        
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        
+        .status.info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🌙 Dark Mode Test Page</h1>
+        
+        <button class="theme-toggle" onclick="toggleTheme()">
+            <i class="fa-regular fa-moon" id="theme-icon"></i>
+        </button>
+        
+        <div class="test-section">
+            <h3>Current Status:</h3>
+            <div id="status-display"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>Test Results:</h3>
+            <div id="test-results"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>Manual Tests:</h3>
+            <button onclick="testThemeToggle()">Test Theme Toggle</button>
+            <button onclick="testLocalStorage()">Test LocalStorage</button>
+            <button onclick="testCSSVariables()">Test CSS Variables</button>
+        </div>
+    </div>
+
+    <script>
+        // Simple theme toggle function
+        function toggleTheme() {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            
+            console.log('Toggling theme from', currentTheme, 'to', newTheme);
+            
+            // Update theme
+            document.documentElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            
+            // Update icon
+            const themeIcon = document.getElementById('theme-icon');
+            if (newTheme === 'dark') {
+                themeIcon.className = 'fa-solid fa-sun';
+                themeIcon.style.color = '#fbbf24';
+            } else {
+                themeIcon.className = 'fa-regular fa-moon';
+                themeIcon.style.color = '#6366f1';
+            }
+            
+            updateStatus();
+        }
+        
+        // Initialize theme
+        function initTheme() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            
+            const themeIcon = document.getElementById('theme-icon');
+            if (savedTheme === 'dark') {
+                themeIcon.className = 'fa-solid fa-sun';
+                themeIcon.style.color = '#fbbf24';
+            } else {
+                themeIcon.className = 'fa-regular fa-moon';
+                themeIcon.style.color = '#6366f1';
+            }
+            
+            updateStatus();
+        }
+        
+        // Update status display
+        function updateStatus() {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const savedTheme = localStorage.getItem('theme');
+            
+            const statusDisplay = document.getElementById('status-display');
+            statusDisplay.innerHTML = `
+                <div class="status info">Current Theme: <strong>${currentTheme}</strong></div>
+                <div class="status info">Saved Theme: <strong>${savedTheme}</strong></div>
+                <div class="status ${currentTheme === savedTheme ? 'success' : 'error'}">
+                    Theme Sync: ${currentTheme === savedTheme ? '✅ OK' : '❌ Mismatch'}
+                </div>
+            `;
+        }
+        
+        // Test functions
+        function testThemeToggle() {
+            const results = document.getElementById('test-results');
+            results.innerHTML = '<div class="status info">Testing theme toggle...</div>';
+            
+            setTimeout(() => {
+                const currentTheme = document.documentElement.getAttribute('data-theme');
+                const savedTheme = localStorage.getItem('theme');
+                
+                if (currentTheme && savedTheme && currentTheme === savedTheme) {
+                    results.innerHTML = '<div class="status success">✅ Theme toggle test passed!</div>';
+                } else {
+                    results.innerHTML = '<div class="status error">❌ Theme toggle test failed!</div>';
+                }
+            }, 500);
+        }
+        
+        function testLocalStorage() {
+            const results = document.getElementById('test-results');
+            const savedTheme = localStorage.getItem('theme');
+            
+            if (savedTheme) {
+                results.innerHTML = `<div class="status success">✅ LocalStorage test passed! Theme: ${savedTheme}</div>`;
+            } else {
+                results.innerHTML = '<div class="status error">❌ LocalStorage test failed! No theme saved.</div>';
+            }
+        }
+        
+        function testCSSVariables() {
+            const results = document.getElementById('test-results');
+            const computedStyle = getComputedStyle(document.documentElement);
+            const bgColor = computedStyle.getPropertyValue('--bg-primary');
+            
+            if (bgColor) {
+                results.innerHTML = `<div class="status success">✅ CSS Variables test passed! Background: ${bgColor}</div>`;
+            } else {
+                results.innerHTML = '<div class="status error">❌ CSS Variables test failed! No CSS variables found.</div>';
+            }
+        }
+        
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', initTheme);
+        
+        // Update status every second
+        setInterval(updateStatus, 1000);
+    </script>
+</body>
+</html>
